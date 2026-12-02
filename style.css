@@ -738,7 +738,3 @@ p {
 
 
 
-/* Respect users who turn off animations */
-@media (prefers-reduced-motion: reduce) {
-  .marquee-track { animation: none; }
-}
